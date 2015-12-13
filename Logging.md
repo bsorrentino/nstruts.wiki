@@ -1,5 +1,3 @@
-## Logging 
-
 To help locate any defects that are present in the software, it's beneficial to generate log messages that tell you what the application is doing. Moreover logging could be useful for security and auditing reasons to help the system administrators to have information about accesses and operations over application. NStruts uses the [Dotnet Commons Logging](http://dotnetcommons.codeplex.com/wikipage?title=Logging&referringTitle=Home) framework to implement logging needs.
 
 ## Dotnet Common Logging Framework
