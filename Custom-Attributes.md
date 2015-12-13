@@ -2,14 +2,14 @@ The NStruts Custom Attributes allows to publish actions without needs to write c
 Outlined below there are the available NStruts attributes:
 
 namespace `NStruts.Attributes`
-* ActionAttribute
-* ActionContainerAttribute
+* [ActionAttribute](#Action)
+* [ActionContainerAttribute](#ActionContainer)
 * ActionParameterAttribute - not supported yet
-* FormObjectAttribute
-* ForwardAttribute
+* [FormObjectAttribute[(#FormObject)
+* [ForwardAttribute](#Forward)
 
 
-### [Action]
+### <a name="Action"></a>[Action]
 
 |Applies to | Class and Method |
 | ------------- | ----------- |
@@ -26,7 +26,7 @@ This attribute can be used in order to declare a new NStruts's Action
 | Scope | string | Form-Object's scope (context|session|application|cache)
 | Path | string | Action's path - mandatory
 
-### [ActionContainer]
+### <a name="ActionContainer"></a>[ActionContainer]
 
 Applies to | Class and Method
 | ------------- | ----------- |
@@ -37,7 +37,7 @@ class | `NStruts.Attributes.ActionContainerAttribute`
 
 This attribute can be used in order to declare that within class there are Method Level Actions (see [ReflectionAction](ReflectionAction) )
 
-### [Forward]
+### <a name="Forward"></a>[Forward]
 
 Applies to | Class and Method
 | ------------- | ----------- |
@@ -54,7 +54,7 @@ Name | string | name that identify the forward object - mandatory
 Path | string | Forward's path - mandatory
 Redirect | bool | it indicates if you want use the http redirect to invoke the forward's path (i) default is false
 
-### [FormObject]
+### <a name="FormObject"></a>[FormObject]
 
 Applies to | Class
 | ------------- | -----------
