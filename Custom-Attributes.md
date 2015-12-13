@@ -35,7 +35,7 @@ constructor | `ActionContainer()`
 Example | `[ActionContainer]`
 class | `NStruts.Attributes.ActionContainerAttribute`
 
-This attribute can be used in order to declare that within class there are Method Level Actions (see [ReflectionAction] )
+This attribute can be used in order to declare that within class there are Method Level Actions (see [ReflectionAction](ReflectionAction) )
 
 ### [Forward]
 
@@ -46,7 +46,7 @@ constructor | `Forward( string name, string path )`
 Example | `[Forward( "success", "/ViewActionDetails.aspx")]`
 class | `NStruts.Attributes.ForwardAttribute`
 
-This attribute can be used in order to declare a new action's forward. (w) It has sense only if is declared an [ActionAttribute] first
+This attribute can be used in order to declare a new action's forward. (w) It has sense only if is declared an [ActionAttribute](ActionAttribute) first
 
  property | type | feature 
 ------------- | ----------- |----------- 
