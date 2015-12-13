@@ -5,7 +5,7 @@ namespace `NStruts.Attributes`
 * [ActionAttribute](#Action)
 * [ActionContainerAttribute](#ActionContainer)
 * ActionParameterAttribute - not supported yet
-* [FormObjectAttribute[(#FormObject)
+* [FormObjectAttribute](#FormObject)
 * [ForwardAttribute](#Forward)
 
 
