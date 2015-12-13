@@ -46,7 +46,7 @@ constructor | `Forward( string name, string path )`
 Example | `[Forward( "success", "/ViewActionDetails.aspx")]`
 class | `NStruts.Attributes.ForwardAttribute`
 
-This attribute can be used in order to declare a new action's forward. (w) It has sense only if is declared an [ActionAttribute](ActionAttribute) first
+This attribute can be used in order to declare a new action's forward. (w) It has sense only if is declared an [ActionAttribute](Action) first
 
  property | type | feature 
 ------------- | ----------- |----------- 
