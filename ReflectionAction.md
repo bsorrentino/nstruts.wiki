@@ -1,11 +1,15 @@
 The class nstruts.actions.ReflectionAction allows to map any methods (also static ones) as an NStruts's action. The mapped methods must be compliant with the following signatures:
 
-signature	note
-public nstruts.Forward MethodName( nstruts.ActionContext actionCtx, System.Web.HttpContext ctx )	public instance method
-public static nstruts.Forward MethodName( nstruts.ActionContext actionCtx, System.Web.HttpContext ctx )	public static method
-Configuration
+signature | note
+--------- | -----
+`public nstruts.Forward MethodName( nstruts.ActionContext actionCtx, System.Web.HttpContext ctx )` | public instance method
+`public static nstruts.Forward MethodName( nstruts.ActionContext actionCtx, System.Web.HttpContext ctx )` | public static method
+
+### Configuration
 
 Below is shown the ReflectionAction Configuration
+
+```xml
 <!-- Reflection Action -->
     <action type="nstruts.actions.ReflectionAction,nstruts" path="/[Action Name]">
       <init-params>
@@ -14,12 +18,14 @@ Below is shown the ReflectionAction Configuration
       </init-params>
       <!-- Forward Declarations -->
     </action>
+```
 
-Example
+### Example
 
 This is the example provided within the NStruts's sample application (i.e. nstrutsweb)
 
 TestReflectionAction.cs
+```c#
 namespace NStruts.Web.Actions
 {
     public class TestReflectionAction
@@ -46,9 +52,11 @@ namespace NStruts.Web.Actions
         }
     }
 }
-
+```
 
 TestReflectionAction configuration
+
+```xml
 <action type="nstruts.actions.ReflectionAction,nstruts" path="/actionA">
       <init-params>
         <param name="type" value="NStruts.Web.Actions.TestReflectionAction,nstrutsweb"/>
@@ -70,3 +78,4 @@ TestReflectionAction configuration
       </init-params>
       <forward name="success" path="/ViewActionDetails.aspx" />
     </action>
+```
