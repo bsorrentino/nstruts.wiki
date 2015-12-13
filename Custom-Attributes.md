@@ -37,6 +37,21 @@ class | `NStruts.Attributes.ActionContainerAttribute`
 
 This attribute can be used in order to declare that within class there are Method Level Actions (see [ReflectionAction](ReflectionAction) )
 
+### <a name="FormObject"></a>[FormObject]
+
+Applies to | Class
+| ------------- | -----------
+Allow Multiple | false
+constructor | `FormObject( string name )`
+Example | `[FormObject( "user" )]`
+class | `NStruts.Attributes.FormObjectAttribute`
+
+This attribute can be used in order to delclare a new NStruts's FormObject
+
+ property | type | feature 
+------------- | ----------- |----------- 
+Name | string | Form-Object's Name - mandatory
+
 ### <a name="Forward"></a>[Forward]
 
 Applies to | Class and Method
@@ -53,18 +68,3 @@ This attribute can be used in order to declare a new action's forward. (w) It ha
 Name | string | name that identify the forward object - mandatory
 Path | string | Forward's path - mandatory
 Redirect | bool | it indicates if you want use the http redirect to invoke the forward's path (i) default is false
-
-### <a name="FormObject"></a>[FormObject]
-
-Applies to | Class
-| ------------- | -----------
-Allow Multiple | false
-constructor | `FormObject( string name )`
-Example | `[FormObject( "user" )]`
-class | `NStruts.Attributes.FormObjectAttribute`
-
-This attribute can be used in order to delclare a new NStruts's FormObject
-
- property | type | feature 
-------------- | ----------- |----------- 
-Name | string | Form-Object's Name - mandatory
